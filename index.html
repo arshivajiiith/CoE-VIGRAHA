@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIGRAHA — IIT Hyderabad × Indian Army</title>
+  <meta name="description" content="VIGRAHA: Virtual, Intelligent, Ground‑breaking Research in AR/VR & High‑Tech Applications — a Centre of Excellence at IIT Hyderabad with the Indian Army (SDD)." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --muted: #93a1b3;
+      --text: #e6edf3;
+      --accent: #7dc5ff;
+      --accent-2: #5ee1a2;
+      --warn: #ffd166;
+      --border: #1e2636;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; backdrop-filter: saturate(180%) blur(10px);
+      background: color-mix(in oklab, var(--bg) 70%, transparent);
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { font-weight: 800; letter-spacing: 0.2px; }
+    .brand .tag { font-weight: 600; color: var(--muted); font-size: 0.9rem; margin-left: 8px; }
+    .links { display: flex; gap: 18px; }
+    .links a { color: var(--muted); font-weight: 600; }
+
+    .hero { padding: 64px 0 32px; }
+    .hero .badge { display: inline-flex; gap: 8px; align-items: center; background: #0f1729; border: 1px solid var(--border); color: var(--muted); padding: 6px 10px; border-radius: 999px; font-size: 0.9rem; }
+    .hero h1 { margin: 14px 0 10px; font-size: clamp(1.8rem, 3.5vw + 1rem, 3rem); line-height: 1.1; }
+    .hero p.lead { color: var(--muted); font-size: 1.1rem; max-width: 70ch; }
+    .cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; font-weight: 600; }
+    .btn.primary { background: linear-gradient(180deg, #1b2740, #0e1527); color: #d7ecff; border-color: #23304a; }
+    .btn.secondary { background: #0f1729; color: var(--accent); }
+
+    section { padding: 34px 0; border-top: 1px solid var(--border); }
+    h2 { margin: 0 0 12px; font-size: 1.6rem; }
+    p { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .kicker { color: var(--accent-2); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.4px; text-transform: uppercase; }
+    .muted { color: var(--muted); }
+
+    .col-4 { grid-column: span 4; }
+    .col-6 { grid-column: span 6; }
+    .col-8 { grid-column: span 8; }
+    .col-12 { grid-column: span 12; }
+
+    @media (max-width: 900px) {
+      .col-4, .col-6, .col-8 { grid-column: span 12; }
+    }
+
+    footer { padding: 28px 0 50px; color: var(--muted); }
+    footer { margin-top: 50px; padding: 28px 0 50px; color: var(--muted); }
+    .small { font-size: 0.92rem; }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:#0f1729; border:1px solid var(--border); color:var(--muted); }
+    .list { margin: 8px 0 0 0; padding-left: 18px; }
+    .list li { margin: 6px 0; }
+    .canvas { display:flex; align-items:center; justify-content:center; min-height: 180px; border: 1px dashed var(--border); border-radius: 10px; background:#0f1729; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">VIGRAHA <span class="tag">IIT Hyderabad × Indian Army</span></div>
+      <nav class="links small">
+        <a href="#about">About</a>
+        <a href="#focus">Focus Areas</a>
+        <a href="#collab">Collaboration</a>
+        <a href="#programs">Programs</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="title">
+      <span class="badge"><span>Centre of Excellence</span><span>•</span><span>VIGRAHA</span></span>
+      <h1 id="title">Virtual, Intelligent, Ground‑breaking Research in AR/VR & High‑Tech Applications</h1>
+      <p class="lead">A Centre of Excellence at IIT Hyderabad, in collaboration with the Indian Army’s Simulator Development Division (ARTRAC), advancing research and innovation in AR/VR, AI, robotics, drones, and related defense technologies.</p>
+      <div class="cta">
+        <a class="btn primary" href="#focus">Explore focus areas →</a>
+        <a class="btn secondary" href="#resources">View sources ↗</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="grid">
+        <div class="col-8">
+          <h2>About the initiative</h2>
+          <p>VIGRAHA is a joint initiative between IIT Hyderabad and the Indian Army’s Simulator Development Division (SDD), under Army Training Command (ARTRAC). It aims to accelerate defense‑technology R&amp;D and capability building across immersive systems and intelligent platforms.</p>
+          <ul class="list">
+            <li>Joint academic programmes, research projects, and innovation initiatives</li>
+            <li>Capacity building: training and certification in emerging technologies</li>
+            <li>Internship opportunities and reciprocal access to facilities</li>
+            <li>Incubation and technology translation aligned to Army priorities</li>
+          </ul>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <div class="kicker">Timeline</div>
+            <h3>MoU and launch coverage</h3>
+            <p class="muted small">Reported August 30–31, 2025 in national and education media. Official pages forthcoming.</p>
+            <div class="pill small">Status: active collaboration</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <h2>Focus areas</h2>
+      <div class="grid">
+        <div class="col-4"><div class="card"><h3>Augmented & Virtual Reality</h3><p class="muted">Immersive systems for training, simulation, and battlefield visualization.</p></div></div>
+        <div class="col-4"><div class="card"><h3>Artificial Intelligence</h3><p class="muted">Perception, decision support, and autonomy for defense applications.</p></div></div>
+        <div class="col-4"><div class="card"><h3>Robotics</h3><p class="muted">Man‑machine teaming and field‑ready robotic platforms.</p></div></div>
+        <div class="col-4"><div class="card"><h3>Drones & Unmanned Systems</h3><p class="muted">UAS/UxS for reconnaissance, logistics, and mission support.</p></div></div>
+        <div class="col-4"><div class="card"><h3>Simulation & Training</h3><p class="muted">High‑fidelity simulators and competency‑based training modules.</p></div></div>
+        <div class="col-4"><div class="card"><h3>Human‑System Integration</h3><p class="muted">Interfaces, sensors, and ergonomics for mission‑critical use.</p></div></div>
+      </div>
+    </section>
+
+    <section id="collab">
+      <h2>Collaboration</h2>
+      <div class="grid">
+        <div class="col-6">
+          <div class="card">
+            <div class="kicker">Partners</div>
+            <h3>IIT Hyderabad × Indian Army (SDD/ARTRAC)</h3>
+            <p class="muted">The collaboration brings together academic research strengths and operational defense priorities to co‑create deployable technologies.</p>
+            <ul class="list">
+              <li>Leadership at IIT Hyderabad includes Dr. Shiva Ji (PI).</li>
+                    <li>Contact: shivaji@des.iith.ac.in</li>
+                    https://people.iith.ac.in/shivaji/ 
+      </ul>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card">
+            <div class="kicker">What this enables</div>
+            <h3>Programs and access</h3>
+            <ul class="list">
+              <li>Training and certification in emerging tech areas</li>
+              <li>Student internships at SDD and joint labs usage</li>
+              <li>Incubation and innovation aligned to Army needs</li>
+            </ul>
+            <p class="muted small">Note: For official calls, eligibility, or contacts, refer to IIT Hyderabad/PIB announcements (see Resources).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <h2>Programs & Opportunities</h2>
+      <div class="grid">
+        <div class="col-12"><div class="card">
+          <p class="muted">Initial reports indicate opportunities for joint academic programmes, internships, training and certifications, and shared facilities. Detailed application processes and timelines will be provided via official channels.</p>
+          <ul class="list">
+            <li>Students: watch for internship/training calls from IITH and SDD</li>
+            <li>Researchers: look for CoE‑linked R&amp;D themes and proposals</li>
+            <li>Startups: track incubation/translation programs aligned to defense</li>
+          </ul>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <h2>Resources & Coverage</h2>
+      <div class="grid">
+        <div class="col-6">
+          <div class="card">
+            <div class="kicker">Updates</div>
+            <h3>Updates</h3>
+            <div class="canvas" aria-label="updates placeholder">Updates here</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card">
+            <div class="kicker">Social</div>
+            <ul class="list">
+              <li><a href="https://www.instagram.com/iithyderabad/p/DODluL2k1ZC/" target="_blank" rel="noopener">IIT Hyderabad — Instagram post</a> <span class="muted small">(login may be required)</span></li>
+            </ul>
+            <p class="muted small">Looking for: official IIT Hyderabad press note and PIB release. Share links to include here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container small">© 2025 VIGRAHA (summary page). This is an informational single‑page site assembled from public sources.
+    </div>
+  </footer>
+</body>
+</html>
